@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
@@ -283,91 +283,123 @@
 
   <header class="header">
     <div class="logo">Velvet</div>
-    <div class="online" id="onlineCount">12,847 en ligne</div>
+    <div class="online" id="onlineCount">12.847 en línea</div>
   </header>
 
   <div class="notice-wrap">
     <div class="notice" id="noticeText">
-      Ce n’est qu’un extrait. Cliquez pour télécharger et installer afin de débloquer le contenu complet. Tout est entièrement gratuit. Suivez les instructions pour installer et ouvrir.
+      Esto es solo un avance. Haz clic para descargar e instalar y desbloquear todo el contenido. Todo es completamente gratis. Sigue las instrucciones para instalar y abrir.
     </div>
   </div>
 
   <section class="grid" id="content"></section>
-  <div class="empty" id="empty">Aucun résultat</div>
+  <div class="empty" id="empty">Sin resultados</div>
 
   <button class="float-dl" id="floatDl" type="button">↓<br>DL</button>
 
   <div class="bottom-bar">
-    <button class="btn-dl" id="btnDownload" type="button">Télécharger & Regarder</button>
-    <button class="btn-play" id="btnPlay" type="button">▶ Lecture immédiate</button>
-    <button class="btn-date" id="btnDate" type="button">💬 Discuter avec elle</button>
+    <button class="btn-dl" id="btnDownload" type="button">Descargar y Ver</button>
+    <button class="btn-play" id="btnPlay" type="button">▶ Ver ahora</button>
+    <button class="btn-date" id="btnDate" type="button">💬 Chatear con ella</button>
   </div>
 
   <script>
     const DOWNLOAD_URL = "https://app.hq8899.top/d/SPANK-kzong_20261212133451.apk";
 
     const translations = {
+      es: {
+        notice: "Esto es solo un avance. Haz clic para descargar e instalar y desbloquear todo el contenido. Todo es completamente gratis. Sigue las instrucciones para instalar y abrir.",
+        btn_dl: "Descargar y Ver",
+        btn_play: "▶ Ver ahora",
+        btn_chat: "💬 Chatear con ella",
+        online: " en línea",
+        download_btn: "Descargar",
+        more_title: "+ Ver más videos gratis",
+        more_desc: "Descarga para desbloquear todo el catálogo",
+        more_btn: "Descargar y Ver más",
+        empty: "Sin resultados"
+      },
       fr: {
         notice: "Ce n’est qu’un extrait. Cliquez pour télécharger et installer afin de débloquer le contenu complet. Tout est entièrement gratuit. Suivez les instructions pour installer et ouvrir.",
         btn_dl: "Télécharger & Regarder",
         btn_play: "▶ Lecture immédiate",
-        btn_chat: "💬 Discuter avec elle"
+        btn_chat: "💬 Discuter avec elle",
+        online: " en ligne",
+        download_btn: "Télécharger",
+        more_title: "+ Voir plus de vidéos gratuites",
+        more_desc: "Téléchargez pour débloquer le catalogue complet",
+        more_btn: "Télécharger & Voir plus",
+        empty: "Aucun résultat"
       },
       en: {
         notice: "This is just a preview. Click to download and install to unlock the full content. Everything is completely free. Follow the prompts to install and open.",
         btn_dl: "Download & Watch",
         btn_play: "▶ Watch Now",
-        btn_chat: "💬 Chat with her"
+        btn_chat: "💬 Chat with her",
+        online: " online",
+        download_btn: "Download",
+        more_title: "+ See more free videos",
+        more_desc: "Download to unlock the full catalog",
+        more_btn: "Download & See more",
+        empty: "No results"
       },
       cs: {
         notice: "Toto je pouze úryvek. Klikněte pro stažení a instalaci a odemkněte kompletní obsah. Vše je zcela zdarma. Postupujte podle pokynů k instalaci a otevření.",
         btn_dl: "Stáhnout a sledovat",
         btn_play: "▶ Sledovat hned",
-        btn_chat: "💬 Chatovat s ní"
+        btn_chat: "💬 Chatovat s ní",
+        online: " online",
+        download_btn: "Stáhnout",
+        more_title: "+ Zobrazit více videí zdarma",
+        more_desc: "Stáhněte si a odemkněte celý katalog",
+        more_btn: "Stáhnout a zobrazit více",
+        empty: "Žádné výsledky"
       }
     };
 
     function getLang() {
-      const lang = (navigator.language || "fr").toLowerCase();
-      if (lang.startsWith("cs")) return "cs";
+      const lang = (navigator.language || "es").toLowerCase();
+      if (lang.startsWith("fr")) return "fr";
       if (lang.startsWith("en")) return "en";
-      return "fr";
+      if (lang.startsWith("cs")) return "cs";
+      return "es"; // 默认西班牙语
     }
 
     const currentLang = getLang();
-    const t = translations[currentLang] || translations.fr;
+    const t = translations[currentLang] || translations.es;
 
     document.getElementById("noticeText").textContent = t.notice;
     document.getElementById("btnDownload").textContent = t.btn_dl;
     document.getElementById("btnPlay").textContent = t.btn_play;
     document.getElementById("btnDate").textContent = t.btn_chat;
+    document.getElementById("empty").textContent = t.empty;
 
     const ITEMS = [
-      {id:"v01",title:"Vidéo 01",cover:"v01.webp",duration:"12:30"},
-      {id:"v02",title:"Vidéo 02",cover:"v02.webp",duration:"18:45"},
-      {id:"v03",title:"Vidéo 03",cover:"v03.webp",duration:"09:20"},
-      {id:"v04",title:"Vidéo 04",cover:"v04.webp",duration:"22:10"},
-      {id:"v05",title:"Vidéo 05",cover:"v05.webp",duration:"15:55"},
-      {id:"v06",title:"Vidéo 06",cover:"v06.webp",duration:"11:40"},
-      {id:"v07",title:"Vidéo 07",cover:"v07.webp",duration:"27:05"},
-      {id:"v08",title:"Vidéo 08",cover:"v08.webp",duration:"14:25"},
-      {id:"v09",title:"Vidéo 09",cover:"v09.webp",duration:"19:50"},
-      {id:"v10",title:"Vidéo 10",cover:"v10.webp",duration:"08:15"},
-      {id:"v11",title:"Vidéo 11",cover:"v11.webp",duration:"21:30"},
-      {id:"v12",title:"Vidéo 12",cover:"v12.webp",duration:"16:40"},
-      {id:"v13",title:"Vidéo 13",cover:"v13.webp",duration:"13:55"},
-      {id:"v14",title:"Vidéo 14",cover:"v14.webp",duration:"24:10"},
-      {id:"v15",title:"Vidéo 15",cover:"v15.webp",duration:"10:05"},
-      {id:"v16",title:"Vidéo 16",cover:"v16.webp",duration:"17:35"},
-      {id:"v17",title:"Vidéo 17",cover:"v17.webp",duration:"20:20"},
-      {id:"v18",title:"Vidéo 18",cover:"v18.webp",duration:"12:50"},
-      {id:"v19",title:"Vidéo 19",cover:"v19.webp",duration:"15:15"},
-      {id:"v20",title:"Vidéo 20",cover:"v20.webp",duration:"18:00"}
+      {id:"v01",title:"Vídeo 01",cover:"v01.webp",duration:"12:30"},
+      {id:"v02",title:"Vídeo 02",cover:"v02.webp",duration:"18:45"},
+      {id:"v03",title:"Vídeo 03",cover:"v03.webp",duration:"09:20"},
+      {id:"v04",title:"Vídeo 04",cover:"v04.webp",duration:"22:10"},
+      {id:"v05",title:"Vídeo 05",cover:"v05.webp",duration:"15:55"},
+      {id:"v06",title:"Vídeo 06",cover:"v06.webp",duration:"11:40"},
+      {id:"v07",title:"Vídeo 07",cover:"v07.webp",duration:"27:05"},
+      {id:"v08",title:"Vídeo 08",cover:"v08.webp",duration:"14:25"},
+      {id:"v09",title:"Vídeo 09",cover:"v09.webp",duration:"19:50"},
+      {id:"v10",title:"Vídeo 10",cover:"v10.webp",duration:"08:15"},
+      {id:"v11",title:"Vídeo 11",cover:"v11.webp",duration:"21:30"},
+      {id:"v12",title:"Vídeo 12",cover:"v12.webp",duration:"16:40"},
+      {id:"v13",title:"Vídeo 13",cover:"v13.webp",duration:"13:55"},
+      {id:"v14",title:"Vídeo 14",cover:"v14.webp",duration:"24:10"},
+      {id:"v15",title:"Vídeo 15",cover:"v15.webp",duration:"10:05"},
+      {id:"v16",title:"Vídeo 16",cover:"v16.webp",duration:"17:35"},
+      {id:"v17",title:"Vídeo 17",cover:"v17.webp",duration:"20:20"},
+      {id:"v18",title:"Vídeo 18",cover:"v18.webp",duration:"12:50"},
+      {id:"v19",title:"Vídeo 19",cover:"v19.webp",duration:"15:15"},
+      {id:"v20",title:"Vídeo 20",cover:"v20.webp",duration:"18:00"}
     ];
 
     function randomOnline() {
       const n = Math.floor(Math.random() * 90000) + 10000;
-      return n.toLocaleString("fr-FR") + " en ligne";
+      return n.toLocaleString("es-ES") + t.online;
     }
 
     function randomLikes() {
@@ -407,7 +439,7 @@
             <div class="card-title">${escapeHtml(item.title)}</div>
             <div class="card-meta">
               <span class="likes">♥ ${randomLikes()}</span>
-              <button class="download-btn" type="button" data-download-button>Télécharger</button>
+              <button class="download-btn" type="button" data-download-button>${t.download_btn}</button>
             </div>
           </div>
         </article>
@@ -416,9 +448,9 @@
       const moreCard = `
         <article class="card more-card" data-download="more" style="grid-column:1/-1; background:linear-gradient(135deg,#1a1a24,#2a1520); border:1px solid #ff2d55;">
           <div class="card-body" style="padding:28px 16px;text-align:center;">
-            <div style="font-size:18px;font-weight:800;margin-bottom:8px;color:#fff;">+ Voir plus de vidéos gratuites</div>
-            <div style="font-size:13px;color:#9ca3af;margin-bottom:16px;">Téléchargez pour débloquer le catalogue complet</div>
-            <button class="download-btn" type="button" data-download-button style="padding:12px 24px;font-size:14px;border-radius:10px;">Télécharger & Voir plus</button>
+            <div style="font-size:18px;font-weight:800;margin-bottom:8px;color:#fff;">${t.more_title}</div>
+            <div style="font-size:13px;color:#9ca3af;margin-bottom:16px;">${t.more_desc}</div>
+            <button class="download-btn" type="button" data-download-button style="padding:12px 24px;font-size:14px;border-radius:10px;">${t.more_btn}</button>
           </div>
         </article>
       `;
