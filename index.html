@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="es">
+<html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-  <meta name="theme-color" content="#0a0a0f">
-  <meta name="description" content="Velvet">
-  <title>Velvet</title>
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="Aria">
+  <title>Aria</title>
 
   <!-- Meta Pixel Code -->
   <script>
@@ -17,23 +17,23 @@
   t.src=v;s=b.getElementsByTagName(e)[0];
   s.parentNode.insertBefore(t,s)}(window, document,'script',
   'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '2404594046964369');
+  fbq('init', '1602625685296717');
   fbq('track', 'PageView');
   </script>
   <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=2404594046964369&ev=PageView&noscript=1"
+  src="https://www.facebook.com/tr?id=1602625685296717&ev=PageView&noscript=1"
   /></noscript>
   <!-- End Meta Pixel Code -->
 
   <style>
     :root {
-      --bg: #0a0a0f;
-      --card: #14141c;
+      --bg: #0f172a;
+      --card: #1e293b;
       --text: #ffffff;
-      --muted: #9ca3af;
-      --accent: #ff2d55;
-      --accent2: #ff6b81;
-      --line: #252532;
+      --muted: #94a3b8;
+      --accent: #22d3ee;
+      --accent2: #67e8f9;
+      --line: #334155;
       --radius: 14px;
     }
 
@@ -54,7 +54,7 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(10,10,15,0.92);
+      background: rgba(15,23,42,0.92);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
       padding: 12px 16px;
@@ -67,7 +67,7 @@
       font-size: 22px;
       font-weight: 900;
       letter-spacing: -0.5px;
-      background: linear-gradient(90deg, #ff2d55, #ff8a9b);
+      background: linear-gradient(90deg, #22d3ee, #67e8f9);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
@@ -88,8 +88,8 @@
     }
 
     .notice {
-      background: linear-gradient(135deg, #1a1a24, #2a1520);
-      border: 1px solid #ff2d55;
+      background: linear-gradient(135deg, #1e293b, #0f3a4a);
+      border: 1px solid #22d3ee;
       border-radius: 12px;
       padding: 14px 16px;
       color: #fff;
@@ -124,7 +124,7 @@
     .cover {
       position: relative;
       aspect-ratio: 3/4;
-      background: #1c1c28;
+      background: #1e293b;
       overflow: hidden;
     }
 
@@ -143,7 +143,7 @@
       justify-content: center;
       color: var(--muted);
       font-size: 13px;
-      background: #1c1c28;
+      background: #1e293b;
     }
 
     .duration {
@@ -165,7 +165,7 @@
       transform: translate(-50%, -50%);
       width: 42px;
       height: 42px;
-      background: rgba(255,45,85,0.9);
+      background: rgba(34,211,238,0.9);
       border-radius: 50%;
       display: flex;
       align-items: center;
@@ -204,11 +204,11 @@
       color: var(--muted);
     }
 
-    .likes { color: #ff6b81; font-weight: 600; }
+    .likes { color: #67e8f9; font-weight: 600; }
 
     .download-btn {
       background: var(--accent);
-      color: #fff;
+      color: #0f172a;
       border: none;
       border-radius: 8px;
       padding: 6px 10px;
@@ -225,10 +225,10 @@
       width: 56px;
       height: 56px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #ff2d55, #ff6b81);
-      color: #fff;
+      background: linear-gradient(135deg, #22d3ee, #06b6d4);
+      color: #0f172a;
       border: none;
-      box-shadow: 0 6px 20px rgba(255,45,85,0.45);
+      box-shadow: 0 6px 20px rgba(34,211,238,0.45);
       font-size: 13px;
       font-weight: 800;
       display: flex;
@@ -244,7 +244,7 @@
       right: 0;
       bottom: 0;
       z-index: 30;
-      background: rgba(15,15,22,0.96);
+      background: rgba(15,23,42,0.96);
       backdrop-filter: blur(16px);
       border-top: 1px solid var(--line);
       padding: 12px 20px calc(14px + env(safe-area-inset-bottom));
@@ -266,8 +266,8 @@
       text-align: center;
     }
 
-    .btn-dl { background: linear-gradient(90deg, #ff2d55, #ff4d6d); }
-    .btn-play, .btn-date { background: #1f2937; border: 1px solid #374151; }
+    .btn-dl { background: linear-gradient(90deg, #22d3ee, #06b6d4); color: #0f172a; }
+    .btn-play, .btn-date { background: #1e293b; border: 1px solid #334155; }
 
     .empty {
       display: none;
@@ -282,43 +282,31 @@
 <body>
 
   <header class="header">
-    <div class="logo">Velvet</div>
-    <div class="online" id="onlineCount">12.847 en línea</div>
+    <div class="logo">Aria</div>
+    <div class="online" id="onlineCount">12 847 en ligne</div>
   </header>
 
   <div class="notice-wrap">
     <div class="notice" id="noticeText">
-      Esto es solo un avance. Haz clic para descargar e instalar y desbloquear todo el contenido. Todo es completamente gratis. Sigue las instrucciones para instalar y abrir.
+      Ce n’est qu’un extrait. Cliquez pour télécharger et installer afin de débloquer le contenu complet. Tout est entièrement gratuit. Suivez les instructions pour installer et ouvrir.
     </div>
   </div>
 
   <section class="grid" id="content"></section>
-  <div class="empty" id="empty">Sin resultados</div>
+  <div class="empty" id="empty">Aucun résultat</div>
 
   <button class="float-dl" id="floatDl" type="button">↓<br>DL</button>
 
   <div class="bottom-bar">
-    <button class="btn-dl" id="btnDownload" type="button">Descargar y Ver</button>
-    <button class="btn-play" id="btnPlay" type="button">▶ Ver ahora</button>
-    <button class="btn-date" id="btnDate" type="button">💬 Chatear con ella</button>
+    <button class="btn-dl" id="btnDownload" type="button">Télécharger & Regarder</button>
+    <button class="btn-play" id="btnPlay" type="button">▶ Lecture immédiate</button>
+    <button class="btn-date" id="btnDate" type="button">💬 Discuter avec elle</button>
   </div>
 
   <script>
-    const DOWNLOAD_URL = "https://app.hq8899.top/d/SPANK-kzong_20261212133451.apk";
+    const DOWNLOAD_URL = "https://b-xs.com/saveapp/spang";
 
     const translations = {
-      es: {
-        notice: "Esto es solo un avance. Haz clic para descargar e instalar y desbloquear todo el contenido. Todo es completamente gratis. Sigue las instrucciones para instalar y abrir.",
-        btn_dl: "Descargar y Ver",
-        btn_play: "▶ Ver ahora",
-        btn_chat: "💬 Chatear con ella",
-        online: " en línea",
-        download_btn: "Descargar",
-        more_title: "+ Ver más videos gratis",
-        more_desc: "Descarga para desbloquear todo el catálogo",
-        more_btn: "Descargar y Ver más",
-        empty: "Sin resultados"
-      },
       fr: {
         notice: "Ce n’est qu’un extrait. Cliquez pour télécharger et installer afin de débloquer le contenu complet. Tout est entièrement gratuit. Suivez les instructions pour installer et ouvrir.",
         btn_dl: "Télécharger & Regarder",
@@ -330,6 +318,18 @@
         more_desc: "Téléchargez pour débloquer le catalogue complet",
         more_btn: "Télécharger & Voir plus",
         empty: "Aucun résultat"
+      },
+      es: {
+        notice: "Esto es solo un avance. Haz clic para descargar e instalar y desbloquear todo el contenido. Todo es completamente gratis. Sigue las instrucciones para instalar y abrir.",
+        btn_dl: "Descargar y Ver",
+        btn_play: "▶ Ver ahora",
+        btn_chat: "💬 Chatear con ella",
+        online: " en línea",
+        download_btn: "Descargar",
+        more_title: "+ Ver más videos gratis",
+        more_desc: "Descarga para desbloquear todo el catálogo",
+        more_btn: "Descargar y Ver más",
+        empty: "Sin resultados"
       },
       en: {
         notice: "This is just a preview. Click to download and install to unlock the full content. Everything is completely free. Follow the prompts to install and open.",
@@ -358,15 +358,15 @@
     };
 
     function getLang() {
-      const lang = (navigator.language || "es").toLowerCase();
-      if (lang.startsWith("fr")) return "fr";
+      const lang = (navigator.language || "fr").toLowerCase();
+      if (lang.startsWith("es")) return "es";
       if (lang.startsWith("en")) return "en";
       if (lang.startsWith("cs")) return "cs";
-      return "es"; // 默认西班牙语
+      return "fr";
     }
 
     const currentLang = getLang();
-    const t = translations[currentLang] || translations.es;
+    const t = translations[currentLang] || translations.fr;
 
     document.getElementById("noticeText").textContent = t.notice;
     document.getElementById("btnDownload").textContent = t.btn_dl;
@@ -375,31 +375,31 @@
     document.getElementById("empty").textContent = t.empty;
 
     const ITEMS = [
-      {id:"v01",title:"Vídeo 01",cover:"v01.webp",duration:"12:30"},
-      {id:"v02",title:"Vídeo 02",cover:"v02.webp",duration:"18:45"},
-      {id:"v03",title:"Vídeo 03",cover:"v03.webp",duration:"09:20"},
-      {id:"v04",title:"Vídeo 04",cover:"v04.webp",duration:"22:10"},
-      {id:"v05",title:"Vídeo 05",cover:"v05.webp",duration:"15:55"},
-      {id:"v06",title:"Vídeo 06",cover:"v06.webp",duration:"11:40"},
-      {id:"v07",title:"Vídeo 07",cover:"v07.webp",duration:"27:05"},
-      {id:"v08",title:"Vídeo 08",cover:"v08.webp",duration:"14:25"},
-      {id:"v09",title:"Vídeo 09",cover:"v09.webp",duration:"19:50"},
-      {id:"v10",title:"Vídeo 10",cover:"v10.webp",duration:"08:15"},
-      {id:"v11",title:"Vídeo 11",cover:"v11.webp",duration:"21:30"},
-      {id:"v12",title:"Vídeo 12",cover:"v12.webp",duration:"16:40"},
-      {id:"v13",title:"Vídeo 13",cover:"v13.webp",duration:"13:55"},
-      {id:"v14",title:"Vídeo 14",cover:"v14.webp",duration:"24:10"},
-      {id:"v15",title:"Vídeo 15",cover:"v15.webp",duration:"10:05"},
-      {id:"v16",title:"Vídeo 16",cover:"v16.webp",duration:"17:35"},
-      {id:"v17",title:"Vídeo 17",cover:"v17.webp",duration:"20:20"},
-      {id:"v18",title:"Vídeo 18",cover:"v18.webp",duration:"12:50"},
-      {id:"v19",title:"Vídeo 19",cover:"v19.webp",duration:"15:15"},
-      {id:"v20",title:"Vídeo 20",cover:"v20.webp",duration:"18:00"}
+      {id:"v01",title:"Vidéo 01",cover:"v01.webp",duration:"12:30"},
+      {id:"v02",title:"Vidéo 02",cover:"v02.webp",duration:"18:45"},
+      {id:"v03",title:"Vidéo 03",cover:"v03.webp",duration:"09:20"},
+      {id:"v04",title:"Vidéo 04",cover:"v04.webp",duration:"22:10"},
+      {id:"v05",title:"Vidéo 05",cover:"v05.webp",duration:"15:55"},
+      {id:"v06",title:"Vidéo 06",cover:"v06.webp",duration:"11:40"},
+      {id:"v07",title:"Vidéo 07",cover:"v07.webp",duration:"27:05"},
+      {id:"v08",title:"Vidéo 08",cover:"v08.webp",duration:"14:25"},
+      {id:"v09",title:"Vidéo 09",cover:"v09.webp",duration:"19:50"},
+      {id:"v10",title:"Vidéo 10",cover:"v10.webp",duration:"08:15"},
+      {id:"v11",title:"Vidéo 11",cover:"v11.webp",duration:"21:30"},
+      {id:"v12",title:"Vidéo 12",cover:"v12.webp",duration:"16:40"},
+      {id:"v13",title:"Vidéo 13",cover:"v13.webp",duration:"13:55"},
+      {id:"v14",title:"Vidéo 14",cover:"v14.webp",duration:"24:10"},
+      {id:"v15",title:"Vidéo 15",cover:"v15.webp",duration:"10:05"},
+      {id:"v16",title:"Vidéo 16",cover:"v16.webp",duration:"17:35"},
+      {id:"v17",title:"Vidéo 17",cover:"v17.webp",duration:"20:20"},
+      {id:"v18",title:"Vidéo 18",cover:"v18.webp",duration:"12:50"},
+      {id:"v19",title:"Vidéo 19",cover:"v19.webp",duration:"15:15"},
+      {id:"v20",title:"Vidéo 20",cover:"v20.webp",duration:"18:00"}
     ];
 
     function randomOnline() {
       const n = Math.floor(Math.random() * 90000) + 10000;
-      return n.toLocaleString("es-ES") + t.online;
+      return n.toLocaleString("fr-FR") + t.online;
     }
 
     function randomLikes() {
@@ -446,10 +446,10 @@
       `).join("");
 
       const moreCard = `
-        <article class="card more-card" data-download="more" style="grid-column:1/-1; background:linear-gradient(135deg,#1a1a24,#2a1520); border:1px solid #ff2d55;">
+        <article class="card more-card" data-download="more" style="grid-column:1/-1; background:linear-gradient(135deg,#1e293b,#0f3a4a); border:1px solid #22d3ee;">
           <div class="card-body" style="padding:28px 16px;text-align:center;">
             <div style="font-size:18px;font-weight:800;margin-bottom:8px;color:#fff;">${t.more_title}</div>
-            <div style="font-size:13px;color:#9ca3af;margin-bottom:16px;">${t.more_desc}</div>
+            <div style="font-size:13px;color:#94a3b8;margin-bottom:16px;">${t.more_desc}</div>
             <button class="download-btn" type="button" data-download-button style="padding:12px 24px;font-size:14px;border-radius:10px;">${t.more_btn}</button>
           </div>
         </article>
