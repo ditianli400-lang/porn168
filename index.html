@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-  <meta name="theme-color" content="#0f172a">
-  <meta name="description" content="Aria">
-  <title>Aria</title>
+  <meta name="theme-color" content="#1a0a14">
+  <meta name="description" content="Nova">
+  <title>Nova</title>
 
   <!-- Meta Pixel Code -->
   <script>
@@ -17,23 +17,23 @@
   t.src=v;s=b.getElementsByTagName(e)[0];
   s.parentNode.insertBefore(t,s)}(window, document,'script',
   'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '1602625685296717');
+  fbq('init', '4506355882914631');
   fbq('track', 'PageView');
   </script>
   <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=1602625685296717&ev=PageView&noscript=1"
+  src="https://www.facebook.com/tr?id=4506355882914631&ev=PageView&noscript=1"
   /></noscript>
   <!-- End Meta Pixel Code -->
 
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
+      --bg: #1a0a14;
+      --card: #2a1520;
       --text: #ffffff;
-      --muted: #94a3b8;
-      --accent: #22d3ee;
-      --accent2: #67e8f9;
-      --line: #334155;
+      --muted: #c4a5b5;
+      --accent: #f43f5e;
+      --accent2: #fb7185;
+      --line: #4a2035;
       --radius: 14px;
     }
 
@@ -54,7 +54,7 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(15,23,42,0.92);
+      background: rgba(26,10,20,0.92);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
       padding: 12px 16px;
@@ -67,7 +67,7 @@
       font-size: 22px;
       font-weight: 900;
       letter-spacing: -0.5px;
-      background: linear-gradient(90deg, #22d3ee, #67e8f9);
+      background: linear-gradient(90deg, #f43f5e, #fb7185);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
@@ -83,13 +83,11 @@
 
     .online::before { content: "●"; margin-right: 5px; font-size: 8px; }
 
-    .notice-wrap {
-      padding: 12px 16px 8px;
-    }
+    .notice-wrap { padding: 12px 16px 8px; }
 
     .notice {
-      background: linear-gradient(135deg, #1e293b, #0f3a4a);
-      border: 1px solid #22d3ee;
+      background: linear-gradient(135deg, #2a1520, #4a1a2a);
+      border: 1px solid #f43f5e;
       border-radius: 12px;
       padding: 14px 16px;
       color: #fff;
@@ -124,7 +122,7 @@
     .cover {
       position: relative;
       aspect-ratio: 3/4;
-      background: #1e293b;
+      background: #2a1520;
       overflow: hidden;
     }
 
@@ -143,7 +141,7 @@
       justify-content: center;
       color: var(--muted);
       font-size: 13px;
-      background: #1e293b;
+      background: #2a1520;
     }
 
     .duration {
@@ -165,7 +163,7 @@
       transform: translate(-50%, -50%);
       width: 42px;
       height: 42px;
-      background: rgba(34,211,238,0.9);
+      background: rgba(244,63,94,0.9);
       border-radius: 50%;
       display: flex;
       align-items: center;
@@ -204,11 +202,11 @@
       color: var(--muted);
     }
 
-    .likes { color: #67e8f9; font-weight: 600; }
+    .likes { color: #fb7185; font-weight: 600; }
 
     .download-btn {
       background: var(--accent);
-      color: #0f172a;
+      color: #fff;
       border: none;
       border-radius: 8px;
       padding: 6px 10px;
@@ -225,10 +223,10 @@
       width: 56px;
       height: 56px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #22d3ee, #06b6d4);
-      color: #0f172a;
+      background: linear-gradient(135deg, #f43f5e, #fb7185);
+      color: #fff;
       border: none;
-      box-shadow: 0 6px 20px rgba(34,211,238,0.45);
+      box-shadow: 0 6px 20px rgba(244,63,94,0.45);
       font-size: 13px;
       font-weight: 800;
       display: flex;
@@ -244,7 +242,7 @@
       right: 0;
       bottom: 0;
       z-index: 30;
-      background: rgba(15,23,42,0.96);
+      background: rgba(26,10,20,0.96);
       backdrop-filter: blur(16px);
       border-top: 1px solid var(--line);
       padding: 12px 20px calc(14px + env(safe-area-inset-bottom));
@@ -266,8 +264,8 @@
       text-align: center;
     }
 
-    .btn-dl { background: linear-gradient(90deg, #22d3ee, #06b6d4); color: #0f172a; }
-    .btn-play, .btn-date { background: #1e293b; border: 1px solid #334155; }
+    .btn-dl { background: linear-gradient(90deg, #f43f5e, #fb7185); }
+    .btn-play, .btn-date { background: #2a1520; border: 1px solid #4a2035; }
 
     .empty {
       display: none;
@@ -280,9 +278,8 @@
 </head>
 
 <body>
-
   <header class="header">
-    <div class="logo">Aria</div>
+    <div class="logo">Nova</div>
     <div class="online" id="onlineCount">12 847 en ligne</div>
   </header>
 
@@ -446,10 +443,10 @@
       `).join("");
 
       const moreCard = `
-        <article class="card more-card" data-download="more" style="grid-column:1/-1; background:linear-gradient(135deg,#1e293b,#0f3a4a); border:1px solid #22d3ee;">
+        <article class="card more-card" data-download="more" style="grid-column:1/-1; background:linear-gradient(135deg,#2a1520,#4a1a2a); border:1px solid #f43f5e;">
           <div class="card-body" style="padding:28px 16px;text-align:center;">
             <div style="font-size:18px;font-weight:800;margin-bottom:8px;color:#fff;">${t.more_title}</div>
-            <div style="font-size:13px;color:#94a3b8;margin-bottom:16px;">${t.more_desc}</div>
+            <div style="font-size:13px;color:#c4a5b5;margin-bottom:16px;">${t.more_desc}</div>
             <button class="download-btn" type="button" data-download-button style="padding:12px 24px;font-size:14px;border-radius:10px;">${t.more_btn}</button>
           </div>
         </article>
